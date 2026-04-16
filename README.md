@@ -30,7 +30,7 @@
 
 📊 GitHub Stats
 
-"Nitin's GitHub stats" (https://github-readme-stats.vercel.app/api?username=nitinkachap &show_icons=true&theme=tokyonight)
+"Nitin's GitHub stats" (https://github-readme-stats.vercel.app/api?username=nitinkachap&show_icons=true&theme=tokyonight)
 
 ---
 
