@@ -1,16 +1,41 @@
-## Hi there 👋
+👋 Hi, I'm Nitin Kachap
 
-<!--
-**nitinkachap/nitinkachap** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA Student | 💻 Aspiring Developer | 🚀 Learning & Building
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🧠 About Me
+
+- 🎓 Currently pursuing BCA
+- 💡 Interested in Web Development & Software Projects
+- 🐧 Linux user (Arch 🔥)
+- 📚 Always learning new technologies step by step
+
+---
+
+🛠️ Skills
+
+- 💻 Languages: Python, Java (Basics)
+- 🐧 OS: Linux
+- 📊 Tools: Pandas, NumPy
+- 🌐 Web: HTML, CSS (Learning)
+
+---
+
+🚀 Projects
+
+- ☔ Weather Web App
+  
+---
+
+📊 GitHub Stats
+
+"Nitin's GitHub stats" (https://github-readme-stats.vercel.app/api?username=nitinkachap &show_icons=true&theme=tokyonight)
+
+---
+
+📫 Connect with Me
+
+- GitHub: https://github.com/nitinkachap
+
+---
