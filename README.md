@@ -25,6 +25,7 @@
 🚀 Projects
 
 - ☔ Weather Web App
+- 🛍️ GenZ mart (online Shopping website)
   
 ---
 
