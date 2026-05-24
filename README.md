@@ -9,7 +9,7 @@
 - 🎓 Currently pursuing BCA
 - 💡 Interested in Web Development & Software Projects
 - 🐧 Linux user (Arch 🔥)
-- 📚 Always learning new technologies step by step
+- 📚 Always learning new technologies 
 
 ---
 
